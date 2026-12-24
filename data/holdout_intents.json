@@ -1,0 +1,6 @@
+[
+  ["zones","Нарисуй границы городских парков"], ["zones","Создай охраняемые зеленые территории"], ["zones","Mapping land parcels for a residential district"], ["zones","Délimiter des polygones de loisirs"],
+  ["roads","Построй линии автомобильных дорог"], ["roads","Модель пешеходных и велосипедных дорожек"], ["roads","Create a connected set of road segments"], ["roads","Créer des routes et des pistes cyclables"],
+  ["transport","Покажи остановки трамвая и автобуса"], ["transport","Расположить станции метрополитена"], ["transport","Plot bus stop locations near downtown"], ["transport","Modèle des arrêts du tramway"],
+  ["points","Создай точки музеев около центра"], ["points","Набор координат кафе и аптек"], ["points","Place several hospitals and shops"], ["points","Localiser des monuments et restaurants"]
+]

@@ -1,0 +1,18 @@
+{
+  "zones": [
+    "зеленые зоны города парки скверы", "границы земельных участков", "территория жилого квартала", "полигон охраняемой природной территории", "зоны промышленного назначения", "площади функционального зонирования", "парки и рекреационные территории", "контуры территории заповедника",
+    "green parks and recreational areas", "residential land use zones", "district boundaries and polygon areas", "protected natural reserve boundaries", "industrial land parcels", "zones vertes et parcs urbains", "limites parcelles terrain", "zones résidentielles polygones"
+  ],
+  "roads": [
+    "дорожные маршруты по городу", "автомобильные трассы", "велосипедные дорожки", "пешеходные маршруты между кварталами", "сеть дорог и магистралей", "линии железной дороги", "маршрут пересекающий район", "линейная сеть улиц",
+    "road network with intersections", "cycle paths and hiking trails", "railway lines and roads", "vehicle routes and street segments", "walking path lines", "itinéraires routiers et rues", "pistes cyclables chemins", "lignes ferroviaires et routes"
+  ],
+  "transport": [
+    "автобусные остановки в районе", "станции метро и платформы", "точки общественного транспорта", "трамвайные остановки около центра", "автобусные терминалы", "станции железнодорожного транспорта", "остановочные пункты автобуса", "остановки общественного транспорта на карте",
+    "bus stops and transit stations", "metro subway stations", "tram stops downtown", "rail transit platforms", "public transportation terminals", "arrêts de bus et métro", "stations tramway", "gares et transport public"
+  ],
+  "points": [
+    "точечные объекты интереса", "местоположения магазинов и кафе", "пункты наблюдения и датчики", "объекты инфраструктуры больницы", "достопримечательности и музеи", "точки размещения объектов", "магазины аптеки рестораны", "памятники и места интереса",
+    "points of interest shops restaurants", "sensor locations measurement points", "museum landmarks tourist attractions", "cafes and grocery stores", "locations of hospitals and clinics", "points intérêt cafés magasins", "capteurs et lieux de mesure", "musées monuments restaurants"
+  ]
+}
