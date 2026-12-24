@@ -1,0 +1,1019 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.3412,
+              59.93079
+            ],
+            [
+              30.3488,
+              59.93079
+            ],
+            [
+              30.3488,
+              59.93421
+            ],
+            [
+              30.3412,
+              59.93421
+            ],
+            [
+              30.3412,
+              59.93079
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 1",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.2812,
+              59.93579
+            ],
+            [
+              30.2888,
+              59.93579
+            ],
+            [
+              30.2888,
+              59.93921
+            ],
+            [
+              30.2812,
+              59.93921
+            ],
+            [
+              30.2812,
+              59.93579
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 2",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.3412,
+              59.92079
+            ],
+            [
+              30.3488,
+              59.92079
+            ],
+            [
+              30.3488,
+              59.92421
+            ],
+            [
+              30.3412,
+              59.92421
+            ],
+            [
+              30.3412,
+              59.92079
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 3",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.3312,
+              59.93079
+            ],
+            [
+              30.3388,
+              59.93079
+            ],
+            [
+              30.3388,
+              59.93421
+            ],
+            [
+              30.3312,
+              59.93421
+            ],
+            [
+              30.3312,
+              59.93079
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 4",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.3212,
+              59.94579
+            ],
+            [
+              30.3288,
+              59.94579
+            ],
+            [
+              30.3288,
+              59.94921
+            ],
+            [
+              30.3212,
+              59.94921
+            ],
+            [
+              30.3212,
+              59.94579
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 5",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.2812,
+              59.94079
+            ],
+            [
+              30.2888,
+              59.94079
+            ],
+            [
+              30.2888,
+              59.94421
+            ],
+            [
+              30.2812,
+              59.94421
+            ],
+            [
+              30.2812,
+              59.94079
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 6",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.3012,
+              59.93079
+            ],
+            [
+              30.3088,
+              59.93079
+            ],
+            [
+              30.3088,
+              59.93421
+            ],
+            [
+              30.3012,
+              59.93421
+            ],
+            [
+              30.3012,
+              59.93079
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 7",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.3012,
+              59.95579
+            ],
+            [
+              30.3088,
+              59.95579
+            ],
+            [
+              30.3088,
+              59.95921
+            ],
+            [
+              30.3012,
+              59.95921
+            ],
+            [
+              30.3012,
+              59.95579
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 8",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.3312,
+              59.94579
+            ],
+            [
+              30.3388,
+              59.94579
+            ],
+            [
+              30.3388,
+              59.94921
+            ],
+            [
+              30.3312,
+              59.94921
+            ],
+            [
+              30.3312,
+              59.94579
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 9",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.2812,
+              59.92579
+            ],
+            [
+              30.2888,
+              59.92579
+            ],
+            [
+              30.2888,
+              59.92921
+            ],
+            [
+              30.2812,
+              59.92921
+            ],
+            [
+              30.2812,
+              59.92579
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Парк 10",
+        "layer": "Парк",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.275,
+          59.9475
+        ]
+      },
+      "properties": {
+        "name": "Школа 1",
+        "layer": "Школа",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.295,
+          59.9325
+        ]
+      },
+      "properties": {
+        "name": "Школа 2",
+        "layer": "Школа",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.295,
+          59.9475
+        ]
+      },
+      "properties": {
+        "name": "Школа 3",
+        "layer": "Школа",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.345,
+          59.9375
+        ]
+      },
+      "properties": {
+        "name": "Школа 4",
+        "layer": "Школа",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.275,
+          59.9325
+        ]
+      },
+      "properties": {
+        "name": "Школа 5",
+        "layer": "Школа",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.323,
+              59.9316
+            ],
+            [
+              30.327,
+              59.9316
+            ],
+            [
+              30.327,
+              59.9334
+            ],
+            [
+              30.323,
+              59.9334
+            ],
+            [
+              30.323,
+              59.9316
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 1",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.313,
+              59.9416
+            ],
+            [
+              30.317,
+              59.9416
+            ],
+            [
+              30.317,
+              59.9434
+            ],
+            [
+              30.313,
+              59.9434
+            ],
+            [
+              30.313,
+              59.9416
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 2",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.283,
+              59.9466
+            ],
+            [
+              30.287,
+              59.9466
+            ],
+            [
+              30.287,
+              59.9484
+            ],
+            [
+              30.283,
+              59.9484
+            ],
+            [
+              30.283,
+              59.9466
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 3",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.323,
+              59.9366
+            ],
+            [
+              30.327,
+              59.9366
+            ],
+            [
+              30.327,
+              59.9384
+            ],
+            [
+              30.323,
+              59.9384
+            ],
+            [
+              30.323,
+              59.9366
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 4",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.313,
+              59.9316
+            ],
+            [
+              30.317,
+              59.9316
+            ],
+            [
+              30.317,
+              59.9334
+            ],
+            [
+              30.313,
+              59.9334
+            ],
+            [
+              30.313,
+              59.9316
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 5",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.303,
+              59.9266
+            ],
+            [
+              30.307,
+              59.9266
+            ],
+            [
+              30.307,
+              59.9284
+            ],
+            [
+              30.303,
+              59.9284
+            ],
+            [
+              30.303,
+              59.9266
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 6",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.293,
+              59.9516
+            ],
+            [
+              30.297,
+              59.9516
+            ],
+            [
+              30.297,
+              59.9534
+            ],
+            [
+              30.293,
+              59.9534
+            ],
+            [
+              30.293,
+              59.9516
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 7",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.343,
+              59.9416
+            ],
+            [
+              30.347,
+              59.9416
+            ],
+            [
+              30.347,
+              59.9434
+            ],
+            [
+              30.343,
+              59.9434
+            ],
+            [
+              30.343,
+              59.9416
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 8",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.273,
+              59.9516
+            ],
+            [
+              30.277,
+              59.9516
+            ],
+            [
+              30.277,
+              59.9534
+            ],
+            [
+              30.273,
+              59.9534
+            ],
+            [
+              30.273,
+              59.9516
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 9",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.303,
+              59.9216
+            ],
+            [
+              30.307,
+              59.9216
+            ],
+            [
+              30.307,
+              59.9234
+            ],
+            [
+              30.303,
+              59.9234
+            ],
+            [
+              30.303,
+              59.9216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 10",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.333,
+              59.9366
+            ],
+            [
+              30.337,
+              59.9366
+            ],
+            [
+              30.337,
+              59.9384
+            ],
+            [
+              30.333,
+              59.9384
+            ],
+            [
+              30.333,
+              59.9366
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 11",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.273,
+              59.9366
+            ],
+            [
+              30.277,
+              59.9366
+            ],
+            [
+              30.277,
+              59.9384
+            ],
+            [
+              30.273,
+              59.9384
+            ],
+            [
+              30.273,
+              59.9366
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 12",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.343,
+              59.9516
+            ],
+            [
+              30.347,
+              59.9516
+            ],
+            [
+              30.347,
+              59.9534
+            ],
+            [
+              30.343,
+              59.9534
+            ],
+            [
+              30.343,
+              59.9516
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 13",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.313,
+              59.9216
+            ],
+            [
+              30.317,
+              59.9216
+            ],
+            [
+              30.317,
+              59.9234
+            ],
+            [
+              30.313,
+              59.9234
+            ],
+            [
+              30.313,
+              59.9216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 14",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.283,
+              59.9566
+            ],
+            [
+              30.287,
+              59.9566
+            ],
+            [
+              30.287,
+              59.9584
+            ],
+            [
+              30.283,
+              59.9584
+            ],
+            [
+              30.283,
+              59.9566
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Дом 15",
+        "layer": "Дом",
+        "source": "synthetic-district",
+        "verified": false
+      }
+    }
+  ],
+  "model_info": {
+    "intent": "Парк × 10, Школа × 5, Дом × 15",
+    "seed": 42
+  }
+}
