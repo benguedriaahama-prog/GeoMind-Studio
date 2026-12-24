@@ -1,0 +1,7 @@
+services:
+  geomind:
+    build: .
+    ports:
+      - "127.0.0.1:8090:8090"
+    read_only: true
+    cap_drop: [ALL]
